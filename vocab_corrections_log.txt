@@ -1,0 +1,263 @@
+CHINESE VOCAB FILE — CORRECTIONS LOG
+=====================================
+Format: [ID] 字 — Field changed
+  BEFORE: ...
+  AFTER:  ...
+  REASON: ...
+
+=====================================
+
+[96] 里
+  BEFORE pinyin: lǐ
+  AFTER  pinyin: lǐ  [NO CHANGE]
+  BEFORE translations: li | ancient measure of length | approx. 500 m | neighborhood | ancient administrative unit of 25 families
+  AFTER  translations: inside | lining | interior | li (unit of distance, approx. 500 m) | neighborhood | village
+  REASON: In simplified Chinese, 里 (lǐ) is used both for the unit of distance AND as the simplified form of 裏/裡 meaning "inside/interior/lining." The primary/most common modern meaning is "inside," which was completely missing from the translation. The unit-of-measure meanings were over-represented and listed first, when they are secondary.
+
+[1334] 面
+  BEFORE translations: face | side | surface | aspect | top | classifier for flat surfaces
+  AFTER  translations: face | side | surface | aspect | (classifier for flat surfaces) | flour | noodles
+  REASON: In simplified Chinese, 面 is also used for 麵 (flour/noodles). This is an extremely common meaning (e.g., 面条, 面包) that was entirely missing. "Top" was removed as it is not a standard meaning of 面.
+
+[2025] 塞
+  BEFORE pinyin: sāi
+  AFTER  pinyin: sāi  [NO CHANGE — sāi is the most common standalone reading]
+  BEFORE translations: to stop up | to stuff | to cope with
+  AFTER  translations: to stop up | to stuff | to squeeze into | (sè) blocked up | (sài) strategic pass | mountain pass
+  REASON: "To cope with" is not a standard meaning of 塞 sāi. The main sāi meanings are physical stuffing/blocking. The other readings (sè = blocked; sài = strategic pass, as in 塞外) are worth noting since this is a polyphonic character, but the primary pinyin sāi is correct for standalone/general use.
+
+[3308] 觉
+  BEFORE pinyin: jué
+  AFTER  pinyin: jué  [NO CHANGE — jué is primary standalone reading]
+  BEFORE translations: to feel | to find that | thinking | awake | aware
+  AFTER  translations: to feel | to find that | awake | aware | (jiào) sleep (as in 睡觉)
+  REASON: "Thinking" is not a standard definition of 觉. The jiào reading (used in 睡觉 "to sleep") is worth noting as a common alternate reading.
+
+[2465] 般
+  BEFORE pinyin: bān
+  AFTER  pinyin: bān  [NO CHANGE — bān is the overwhelmingly primary reading]
+  BEFORE translations: sort | kind | class | way | manner
+  AFTER  translations: sort | kind | class | way | manner  [NO CHANGE]
+  REASON: No change needed. bān is the primary and essentially only modern reading (pán only appears in the archaic compound 般乐). Translations are accurate.
+
+[791] 精神
+  BEFORE pinyin: jīng shén
+  AFTER  pinyin: jīng shén  [NO CHANGE]
+  BEFORE translations: vigor | vitality | drive | spiritual
+  AFTER  translations: spirit | mind | essence | vigor | vitality | lively | energetic | mental | psychological
+  REASON: The translations were too narrow and missed the primary meanings. 精神 most commonly means "spirit/mind/consciousness" (e.g., 精神状态 = mental state, 精神病 = mental illness). "Drive" and "spiritual" are not standard translations. "Vigor/vitality/energetic" are correct for the secondary meaning.
+
+[740] 神
+  BEFORE translations: god | deity | supernatural | magical | mysterious
+  AFTER  translations: god | deity | spirit | soul | divine | supernatural | mysterious | lively | expression | look
+  REASON: "Soul/spirit" and "expression/look" (as in 神情, 眼神) are core meanings of 神 that were missing. "Magical" is not a standard dictionary definition.
+
+[2863] 量
+  BEFORE pinyin: liàng
+  AFTER  pinyin: liàng  [NO CHANGE — liàng is the primary reading as standalone character]
+  BEFORE translations: capacity | quantity | amount | to estimate | abbr. for
+  AFTER  translations: capacity | quantity | amount | to estimate | (liáng) to measure | (classifier for grammar) measure word
+  REASON: "abbr. for" is incomplete — it was truncated and should refer to 量词 (measure word/classifier). The liáng reading (to measure, as in 测量, 量体温) is common and worth noting. The truncated "abbr. for" entry should be completed.
+
+[2145] 雨
+  BEFORE translations: (literary) to rain | (of rain, snow etc) to fall | to precipitate | to wet
+  AFTER  translations: rain | (literary/classical) to rain | to fall (of precipitation)
+  REASON: The primary and overwhelmingly common meaning of 雨 is the noun "rain," which was completely missing. The translations only listed the literary verbal usages. "To precipitate" and "to wet" are non-standard translations for this character.
+
+[509] 成
+  BEFORE translations: to succeed | to finish | to complete | to accomplish | to become
+  AFTER  translations: to succeed | to finish | to complete | to accomplish | to become | to turn into | OK | all right | one-tenth
+  REASON: Several important meanings were missing: "to turn into," "OK/alright" (e.g., 成！行！), and "one-tenth" (e.g., 三成 = 30%). These are all standard CC-CEDICT definitions that were dropped.
+
+[615] 第
+  BEFORE translations: (prefix indicating ordinal number, as in "sixth") | (literary) grades in which successful candidates in the imperial examinations were placed | (old) residence of a high official | (literary) but | however
+  AFTER  translations: (prefix indicating ordinal number, e.g. 第一 = first, 第六 = sixth)
+  REASON: The literary/archaic meanings (exam grades, official residence, "but/however") are extremely rare in modern usage and clutter the entry. The only meaning relevant for a modern learner is the ordinal prefix. These archaic senses should be removed per the instruction to remove rare meanings.
+
+[1721] 反
+  BEFORE translations: contrary | in reverse | inside out or upside down | to reverse | to return
+  AFTER  translations: contrary | opposite | in reverse | inside out or upside down | to reverse | to oppose | against | anti- | to rebel | to return
+  REASON: Key meanings "to oppose," "against," "anti-," and "to rebel" were missing. These are among the most common uses of 反 (e.g., 反对, 反抗, 反革命).
+
+[3431] 除
+  BEFORE translations: to get rid of | to remove | to exclude | to eliminate | to wipe out
+  AFTER  translations: to get rid of | to remove | to exclude | to eliminate | to wipe out | to divide (math) | except | not including
+  REASON: Two important meanings were missing: the mathematical "to divide" (e.g., 八除以二 = eight divided by two) and the preposition "except/not including," which is extremely common in everyday Chinese.
+
+[2575] 顶
+  BEFORE translations: apex | crown of the head | top | roof | most
+  AFTER  translations: apex | crown of the head | top | roof | most | to carry on one's head | to push up | to support | to go against | to substitute | (classifier for hats)
+  REASON: The verb meanings of 顶 were entirely missing. "To carry on one's head," "to support/prop up," "to go against/butt," and "to substitute/replace" are all standard and common meanings. 顶 is also a classifier for hats.
+
+[56] 上
+  BEFORE translations: (bound form) up | upper | above | previous | first (of multiple parts)
+  AFTER  translations: up | upper | above | on | previous | first (of multiple parts) | to go to | to get on | to attend (class/work)
+  REASON: Critical common meanings were missing: "on" (as a positional word, e.g., 桌子上), "to go to/attend" (上学, 上班, 上课), and "to get on" (上车). These are among the most frequent uses of 上 in everyday speech.
+
+[32] 来
+  BEFORE translations: to come
+  AFTER  translations: to come | to arrive | (used before a verb to indicate doing something) | ever since | (particle indicating future intention)
+  REASON: While "to come" is the core meaning, 来 has several other very common grammatical uses that a learner needs to know: used before verbs as an informal invitation to action (来，我给你讲 = "let me tell you"), indicating time from past to present (从来, 以来), and as a particle in directional complements.
+
+[3369] 石
+  BEFORE pinyin: shí
+  AFTER  pinyin: shí  [NO CHANGE]
+  BEFORE translations: rock | stone | stone inscription | one of the eight categories of ancient musical instruments
+  AFTER  translations: rock | stone | (dàn) unit of dry measure (archaic alternate reading)
+  REASON: "Stone inscription" and "one of the eight categories of ancient musical instruments" are extremely obscure/archaic meanings. The much more relevant note is that 石 has an alternate reading dàn (a unit of dry measure) in classical contexts, though shí is overwhelmingly the common reading.
+
+[62] 看
+  BEFORE pinyin: kàn
+  AFTER  pinyin: kàn  [NO CHANGE — kàn is primary; kān = to look after/guard is alternate]
+  BEFORE translations: to see | to look at | to read | to watch | to visit
+  AFTER  translations: to see | to look at | to read | to watch | to visit | to think | to consider | to treat (medically) | it depends
+  REASON: "To think/consider" (我看... = "I think..."), "to treat medically" (看病 = to see a doctor), and "it depends" (看情况) are very common uses of 看 that were missing.
+
+[825] 管
+  BEFORE translations: to take care (of) | to control | to manage | to be in charge of | to look after
+  AFTER  translations: to take care (of) | to control | to manage | to be in charge of | to look after | pipe | tube | wind instrument | (classifier for tube-shaped objects)
+  REASON: The noun meanings of 管 — "pipe/tube" and "wind instrument" — were entirely missing. 管 as a noun (水管 = water pipe, 管道 = pipeline) is very common.
+
+[236] 新
+  BEFORE translations: new | newly | meso- (chemistry)
+  AFTER  translations: new | newly | fresh
+  REASON: "Meso- (chemistry)" is a highly specialized/rare meaning that should be removed per instruction. The core meanings are simply "new" and "newly." "Fresh" is a natural addition.
+
+[3034] 新生
+  BEFORE translations: new | newborn | emerging | nascent | rebirth
+  AFTER  translations: new | newborn | emerging | nascent | rebirth | new student | freshman
+  REASON: 新生 very commonly means "new student/freshman" (大学新生 = college freshman), a meaning that was missing.
+
+[532] 派
+  BEFORE translations: clique | school | group | faction | to dispatch
+  AFTER  translations: clique | school | faction | group | style | to dispatch | to send | to assign | pie (loanword)
+  REASON: "Style" (as in 派头 = style/flair, 气派 = impressive manner) and "to send/assign" (派遣) are common meanings. "Pie" (apple pie = 苹果派) is a loanword meaning worth including. These were missing.
+
+[3180] 开关
+  BEFORE translations: power switch | gas valve | to open the city (or frontier) gate | to open and close | to switch on and off
+  AFTER  translations: switch (electrical) | power switch | to turn on and off | on-off
+  REASON: "Gas valve," "to open the city/frontier gate," and "to open and close" are either rare or archaic uses. 开关 is almost exclusively used in modern Chinese to mean "switch" (light switch, power switch). The archaic meanings clutter this entry.
+
+[3560] 一代
+  BEFORE pinyin: yí dài
+  AFTER  pinyin: yī dài
+  REASON: The pinyin shows yí dài, suggesting tone sandhi has been baked in. While 一 does change to 2nd tone before 4th-tone syllables, the canonical/dictionary pinyin for 一 in compounds is yī. This should be listed as yī dài (with the note that it is pronounced yí dài in speech due to tone sandhi). The pinyin in a vocab list should reflect the base/dictionary form.
+
+[138] 一
+  BEFORE pinyin: yī
+  AFTER  pinyin: yī  [NO CHANGE]
+  BEFORE translations: one | single | a (article) | as soon as | entire
+  AFTER  translations: one | single | a (article) | entire | as soon as | (also pronounced yí before 4th tone, yì before 1st/2nd/3rd tone due to tone sandhi)
+  REASON: The existing translations are fine but reordering improves clarity. A note about tone sandhi is helpful for a learner.
+
+[2290] 比起
+  BEFORE translations: compared with
+  AFTER  translations: compared with | in comparison to
+  REASON: Minor addition for completeness — "in comparison to" is equivalent but useful.
+
+[1846] 身
+  BEFORE translations: body | life | oneself | personally | one's morality and conduct
+  AFTER  translations: body | life | oneself | personally | one's morality and conduct | (classifier for sets of clothing)
+  REASON: 身 is used as a classifier for outfits/sets of clothing (一身衣服 = a set of clothes), a common usage that was missing.
+
+[2652] 感
+  BEFORE translations: to feel | to move | to touch | to affect | feeling
+  AFTER  translations: to feel | to be moved | to touch | to affect | feeling | sense | gratitude
+  REASON: "Sense" (感官 = sense organ, 感觉 = feeling/sense) and "gratitude" (感谢 = to thank) are important common meanings. "To move" is better as "to be moved" to clarify it means emotionally moved.
+
+[2547] 力
+  BEFORE translations: power | force | strength | ability | strenuously
+  AFTER  translations: power | force | strength | ability | effort | strenuously
+  REASON: "Effort" is a core meaning of 力 (尽力 = to do one's best; 出力 = to exert effort) that was missing.
+
+[516] 起
+  BEFORE translations: to rise | to raise | to get up | to set out | to start
+  AFTER  translations: to rise | to raise | to get up | to set out | to start | to initiate | (classifier for incidents/events)
+  REASON: "To initiate" (起诉 = to file a lawsuit; 发起 = to initiate) and the classifier use (一起案件 = one case/incident) are common meanings that were absent.
+
+[267] 出
+  BEFORE translations: to go out | to come out | to occur | to produce | to happen
+  AFTER  translations: to go out | to come out | to occur | to produce | to happen | to appear | outward | (directional complement indicating outward movement)
+  REASON: The directional complement usage of 出 is extremely common in compound verbs (说出, 拿出, 走出). "To appear" and "outward" meaning are also standard.
+
+[44] 到
+  BEFORE translations: to reach | to arrive | to leave for | to go to | to (a place)
+  AFTER  translations: to reach | to arrive | to go to | until | up to | thoughtful | considerate
+  REASON: "Until/up to" (到五点 = until 5 o'clock) is a very common usage that was missing. "Thoughtful/considerate" (做事很到 = very thorough) is also used. "To leave for" is unusual phrasing — it should simply be "to go to."
+
+[113] 而
+  BEFORE translations: and | as well as | and so | but (not) | yet (not)
+  AFTER  translations: and | as well as | but | yet | and so | (literary connective particle)
+  REASON: Minor reordering. The existing translations are generally accurate. Noting it as a literary/formal connective adds clarity.
+
+[48] 能
+  BEFORE translations: can | to be able to | might possibly | ability | (physics) energy
+  AFTER  translations: can | to be able to | might possibly | ability | energy (physics)
+  REASON: Minor formatting fix. Translations are otherwise correct.
+
+[362] 开
+  BEFORE translations: to open (transitive or intransitive) | (of ships, vehicles, troops etc) to start | to turn on | to put in operation | to operate
+  AFTER  translations: to open | to start | to turn on | to operate | to hold (a meeting/event) | to write out (a prescription/bill) | to boil
+  REASON: Key missing meanings: "to hold" (开会 = to hold a meeting; 开派对 = to throw a party), "to write out" (开处方 = write a prescription; 开发票 = issue a receipt), and "to boil" (水开了 = the water is boiling) are all extremely common uses of 开 that were absent.
+
+[1739] 风
+  BEFORE translations: wind | news | style | custom | manner
+  AFTER  translations: wind | news | style | custom | manner | scene | practice | (bound form) to fan | (classifier for gusts of wind)
+  REASON: "Scene" (风景 = scenery/landscape) is a very common compound meaning. Translations are otherwise solid.
+
+# Vocabulary Corrections Log
+
+1. **刘 (liú)**
+   - Before: (classical) a type of battle-ax | to kill | to slaughter
+   - After: surname Liu | (classical) a type of battle-ax | to kill | to slaughter
+   - Reason: The most common modern meaning is the surname "Liu", which was missing.
+
+2. **中 (zhōng)**
+   - Before: middle | center | china | chinese | within | among | while (doing sth)
+   - After: middle | center | China | Chinese | within | among | while (doing sth)
+   - Reason: Minor capitalization fix for "China" and "Chinese".
+
+3. **对 (duì)**
+   - Before: right | correct | towards | at | for
+   - After: right | correct | towards | at | for | to face | opposite | pair | couple
+   - Reason: Missing several common meanings such as "to face", "opposite", and "pair/couple" (as in 一对).
+
+4. **旗 (qí)**
+   - Before: banner | flag | (in Qing times) Manchu (cf. ) | administrative subdivision in inner Mongolia equivalent to county
+   - After: banner | flag | (in Qing times) Manchu | administrative subdivision in inner Mongolia equivalent to county
+   - Reason: The "(cf. )" contains empty parentheses due to a script parsing error that removed the Chinese characters.
+
+5. **仿 (fǎng)**
+   - Before: seemingly
+   - After: to imitate | to copy | seemingly | as if
+   - Reason: Missing the primary and very common character meanings of "to imitate" and "to copy" (as in 模仿). 
+
+6. **种 (zhǒng)**
+   - Before: to plant | to grow | to cultivate
+   - After: seed | species | kind | type | classifier for types
+   - Reason: The translations provided ("to plant", "to grow") belong to the pinyin reading `zhòng`, not `zhǒng`. Since `zhǒng` is the most common reading for this character, the translations should be updated to match the given pinyin.
+
+7. **者 (zhě)**
+   - Before: (after a verb or adjective) one who (is) ... | (after a noun) person involved in ... | -er | -ist | (used after a number or or to refer to sth mentioned previously)
+   - After: (after a verb or adjective) one who (is) ... | (after a noun) person involved in ... | -er | -ist | (used after a number to refer to sth mentioned previously)
+   - Reason: Contains a typo ("or or") caused by a dictionary parsing error.
+
+8. **和 (hé)**
+   - Before: old | harmonious
+   - After: and | together with | with | sum | peace | harmony | harmonious
+   - Reason: "old" is completely incorrect. The most central meanings of this character ("and", "with", "peace", "harmony") were missing and should be added.
+
+9. **串 (chuàn)**
+   - Before: to string together | to skewer | to connect wrongly | to gang up | to rove
+   - After: string | bunch | skewer | to string together | to skewer | to connect wrongly | to gang up | to rove
+   - Reason: Missing the common noun and classifier meanings ("string", "bunch", "skewer").
+
+10. **比 (bǐ)**
+    - Before: to compare | (followed by a noun and adjective) more {adj.} than {noun} | ratio | to gesture | (in some compounds derived from Classical Chinese)
+    - After: to compare | to contrast | to liken to | (particle used for comparison and '-er than') | ratio | to gesture
+    - Reason: "(in some compounds derived from Classical Chinese)" is not an actual translation, just a dictionary note lacking the meaning. Cleaned up the grammatical explanations to be more concise.
+
+11. **许 (xǔ)**
+    - Before: to allow | to permit | to promise | to praise | somewhat
+    - After: to allow | to permit | to promise | to praise | somewhat | perhaps | maybe
+    - Reason: Missing the extremely common meaning of "perhaps/maybe" (as seen in the word 也许).
